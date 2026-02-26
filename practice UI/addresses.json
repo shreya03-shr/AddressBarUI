@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "addressLine1": "Ramaiah Institute of Technology, Mathikere, Karnataka",
+    "addressLine2": "16 Cambridge Road, Halasuru, Bengaluru",
+    "state": "Karnataka",
+    "pincode": "560008"
+  },
+  {
+    "id": 2,
+    "addressLine1": "Office Building, 5th Floor",
+    "addressLine2": "MG Road, Bengaluru",
+    "state": "Karnataka",
+    "pincode": "560001"
+  },
+  {
+    "id": 3,
+    "addressLine1": "Apartment 304, Green Valley",
+    "addressLine2": "Whitefield, Bengaluru",
+    "state": "Karnataka",
+    "pincode": "560066"
+  },
+  {
+    "id": 4,
+    "addressLine1": "Villa 12, Palm Gardens",
+    "addressLine2": "Electronic City, Bengaluru",
+    "state": "Karnataka",
+    "pincode": "560100"
+  },
+  {
+    "id": 5,
+    "addressLine1": "Tower B, Tech Park",
+    "addressLine2": "Outer Ring Road, Bengaluru",
+    "state": "Karnataka",
+    "pincode": "560037"
+  }
+]
